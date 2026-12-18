@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleName</key><string>Sentinel</string>
+<key>CFBundleDisplayName</key><string>Sentinel</string>
+<key>CFBundleIdentifier</key><string>ae.sentinel.desktop</string>
+<key>CFBundleExecutable</key><string>Sentinel</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleShortVersionString</key><string>0.1.7</string>
+<key>CFBundleVersion</key><string>8</string>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSHumanReadableCopyright</key><string>Sentinel · Local AI phishing protection</string>
+<key>NSAccessibilityUsageDescription</key><string>Sentinel reads text exposed by selected messaging apps and notifications to check for scams on this Mac.</string>
+<key>NSScreenCaptureUsageDescription</key><string>With your permission, Sentinel reads text from the selected messaging app window. Images are processed on this Mac and are not saved.</string>
+<key>NSPrincipalClass</key><string>NSApplication</string>
+<key>CFBundleIconFile</key><string>AppIcon</string>
+</dict></plist>

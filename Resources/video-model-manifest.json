@@ -1,0 +1,61 @@
+{
+  "files": [
+    {
+      "path": "models/config.json",
+      "sha256": "d4de7306401cddb6101a46c48d167f9d7bae0ce065e28fae2693c983797e64c8",
+      "bytes": 781
+    },
+    {
+      "path": "models/PURE_TSCAN.pth",
+      "sha256": "ba02d9c5866779d57923bfe0d6bf0b1652b4de5443193185ac0b74a492a1ae87",
+      "bytes": 8922589
+    },
+    {
+      "path": "models/syncnet-pinned.model",
+      "sha256": "961e8696f888fce4f3f3a6c3d5b3267cf5b343100b238e79b2659bff2c605442",
+      "bytes": 54573114
+    },
+    {
+      "path": "models/forgery.onnx",
+      "sha256": "3519c22b9695f99ddc00821228eeac91239065a90bfbdb4917858b3ec1dcfc42",
+      "bytes": 87333629
+    },
+    {
+      "path": "models/preprocessor_config.json",
+      "sha256": "ae9bb157b9629887cc74913a4e7c12c9308f374f0930e8072320e8f2e1583c5e",
+      "bytes": 353
+    },
+    {
+      "path": "vendor/TS_CAN.py",
+      "sha256": "987b7e39be59016b136fc71c146b5a71ba1b22d28695fb1cfe6a7307f6dd5ce1",
+      "bytes": 11132
+    },
+    {
+      "path": "vendor/SyncNetModel.py",
+      "sha256": "41b85aed0006546cb2d6dc9180c5bc3dac737ab80eff643022e397a349c30c22",
+      "bytes": 3342
+    }
+  ],
+  "forgery": {
+    "repository": "onnx-community/Deep-Fake-Detector-v2-Model-ONNX",
+    "revision": "4ea3d66dfb1bedca29727c6a0c6fa061d5f3f9c9",
+    "source": "prithivMLmods/Deep-Fake-Detector-v2-Model"
+  },
+  "syncnet": {
+    "source": "joonson/syncnet_python",
+    "revision": "907c0b579c2e2d83f0eae1b2ac9e720cde4e5623",
+    "weightsRepository": "lithiumice/syncnet",
+    "weightsRevision": "16abbb51f33a0f34acd9add2ad0741bce6496531",
+    "originalWeights": "https://www.robots.ox.ac.uk/~vgg/software/lipsync/data/syncnet_v2.model"
+  },
+  "pulse": {
+    "source": "ubicomplab/rPPG-Toolbox",
+    "revision": "b7500b848f84ad7f86e277b4612563b69f4f88f9",
+    "checkpoint": "PURE_TSCAN.pth"
+  },
+  "python": {
+    "release": "20261026",
+    "version": "3.12.16",
+    "archiveSha256": "353d5f1b4fd2715e7053f12f068435d5bbad16b91e057006b5d01e0925709a7e"
+  }
+}

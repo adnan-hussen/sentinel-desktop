@@ -1,0 +1,28 @@
+Sentinel uses:
+
+Google LiteRT-LM v0.19.1
+https://github.com/google-ai-edge/LiteRT-LM
+Copyright Google LLC. Licensed under Apache License 2.0.
+The upstream license is bundled as LiteRT-LM-LICENSE.txt.
+The downloaded Swift wrappers are unmodified and verified against pinned Git blob hashes.
+The native runtime archive is verified against Google's published SHA-256 checksum.
+
+Gemma 4 E2B IT
+https://huggingface.co/google/gemma-4-E2B-it
+Deployment weights: https://huggingface.co/litert-community/gemma-4-E2B-it-litert-lm
+Model card license: Apache-2.0. Model provenance is in model-manifest.json.
+
+Apple frameworks are supplied by macOS, including Vision OCR, ScreenCaptureKit,
+Accessibility, SwiftUI, AppKit, CryptoKit, Security and ServiceManagement.
+Additional components in the separate Sentinel Qwen edition:
+
+Qwen3.5-0.8B, developed by the Qwen team, Apache License 2.0.
+Q8_0 GGUF quantization distributed by Unsloth:
+https://huggingface.co/unsloth/Qwen3.5-0.8B-GGUF
+Pinned file/revision/checksum: Resources/qwen-model-manifest.json.
+Bundled license: Qwen-LICENSE.txt.
+
+llama.cpp b12246, MIT License, Copyright the llama.cpp contributors.
+https://github.com/ggml-org/llama.cpp
+Bundled license: llama-LICENSE.txt.
+

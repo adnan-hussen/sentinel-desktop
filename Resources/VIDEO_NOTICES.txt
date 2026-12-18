@@ -1,0 +1,24 @@
+Experimental video-analysis components
+
+Visual forgery: prithivMLmods/Deep-Fake-Detector-v2-Model, ONNX conversion by onnx-community.
+Model card: https://huggingface.co/prithivMLmods/Deep-Fake-Detector-v2-Model
+Declared model license: Apache-2.0. Standard Apache license text is included in Qwen-LICENSE.txt.
+The model is an image classifier applied to face samples, not a validated video-authentication system.
+
+SyncNet: Joon Son Chung and Andrew Zisserman, Out of time: automated lip sync in the wild, ACCV workshop 2016.
+Code: https://github.com/joonson/syncnet_python
+Original weights and terms: https://www.robots.ox.ac.uk/~vgg/software/lipsync/
+Oxford states: The model can be used for research purposes under Creative Commons Attribution License.
+This prototype does not establish commercial redistribution rights beyond those published terms.
+Pinned identical-weight mirror: https://huggingface.co/lithiumice/syncnet
+
+TS-CAN: Xin Liu, Josh Fromm, Shwetak Patel, Daniel McDuff, NeurIPS 2020.
+Implementation and PURE-trained checkpoint: https://github.com/ubicomplab/rPPG-Toolbox
+The original toolbox license is included in vendor/rPPG-LICENSE.txt.
+Pulse signal presence is not medical information or proof of authenticity. No heart rate is reported.
+
+Python runtime: CPython 3.12.16, astral-sh/python-build-standalone release 20261026.
+CPython and bundled dependency licenses are retained inside the Python installation.
+Dependencies include PyTorch, ONNX Runtime, NumPy, SciPy, Pillow, and python_speech_features.
+
+All model sources, revisions, checksums, and file sizes are recorded in video-model-manifest.json.
